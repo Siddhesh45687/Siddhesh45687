@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://stellar-folio-ai.lovable.app">
+<a href="https://siddhesh45687.github.io/">
 <img src="https://img.shields.io/badge/PORTFOLIO-00E676?style=for-the-badge&logo=googlechrome&logoColor=000000"/>
 </a>
 
@@ -513,7 +513,7 @@ width="90%"
 
 <div align="center">
 
-<a href="https://stellar-folio-ai.lovable.app">
+<a href="https://siddhesh45687.github.io/">
 
 <img src="https://img.shields.io/badge/🌐%20PORTFOLIO-00E676?style=for-the-badge&labelColor=050505"/>
 
